@@ -1,0 +1,14 @@
+{
+  "name": "spine-and-nerve-site",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Spine & Nerve Ghana static website",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "check": "node scripts/check-assets.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,293 @@
+[build]
+  publish = "."
+  functions = "netlify/functions"
+
+[[redirects]]
+  from = "/api/appointments"
+  to = "/.netlify/functions/appointments"
+  status = 200
+
+[[redirects]]
+  from = "/api/newsletter"
+  to = "/.netlify/functions/newsletter"
+  status = 200
+
+# Old Google / WordPress URLs → dedicated pages (prefer full pages over ?section=)
+
+[[redirects]]
+  from = "/contact"
+  to = "/?section=contact"
+  status = 301
+
+[[redirects]]
+  from = "/contact/"
+  to = "/?section=contact"
+  status = 301
+
+[[redirects]]
+  from = "/back-neck-pain-treatment"
+  to = "/pages/back-neck-treatment.html"
+  status = 301
+
+[[redirects]]
+  from = "/back-neck-pain-treatment/"
+  to = "/pages/back-neck-treatment.html"
+  status = 301
+
+[[redirects]]
+  from = "/knee-decompression"
+  to = "/pages/knee-decompression.html"
+  status = 301
+
+[[redirects]]
+  from = "/knee-decompression/"
+  to = "/pages/knee-decompression.html"
+  status = 301
+
+[[redirects]]
+  from = "/neuropathy-treatment"
+  to = "/pages/neuropathy-treatment.html"
+  status = 301
+
+[[redirects]]
+  from = "/neuropathy-treatment/"
+  to = "/pages/neuropathy-treatment.html"
+  status = 301
+
+[[redirects]]
+  from = "/about/dr-craig-slapinski"
+  to = "/pages/dr-craig-slapinski.html"
+  status = 301
+
+[[redirects]]
+  from = "/about/dr-craig-slapinski/"
+  to = "/pages/dr-craig-slapinski.html"
+  status = 301
+
+[[redirects]]
+  from = "/about"
+  to = "/pages/about-team.html"
+  status = 301
+
+[[redirects]]
+  from = "/about/"
+  to = "/pages/about-team.html"
+  status = 301
+
+[[redirects]]
+  from = "/about/*"
+  to = "/pages/about-team.html"
+  status = 301
+
+[[redirects]]
+  from = "/symptoms/back-and-neck-pain"
+  to = "/pages/back-neck-pain.html"
+  status = 301
+
+[[redirects]]
+  from = "/symptoms/back-and-neck-pain/"
+  to = "/pages/back-neck-pain.html"
+  status = 301
+
+[[redirects]]
+  from = "/symptoms/knee-and-hip-pain"
+  to = "/pages/knee-hip-pain.html"
+  status = 301
+
+[[redirects]]
+  from = "/symptoms/knee-and-hip-pain/"
+  to = "/pages/knee-hip-pain.html"
+  status = 301
+
+[[redirects]]
+  from = "/symptoms/neuropathy"
+  to = "/pages/neuropathy.html"
+  status = 301
+
+[[redirects]]
+  from = "/symptoms/neuropathy/"
+  to = "/pages/neuropathy.html"
+  status = 301
+
+[[redirects]]
+  from = "/symptoms/*"
+  to = "/pages/back-neck-pain.html"
+  status = 301
+
+[[redirects]]
+  from = "/resources/faqs"
+  to = "/pages/faqs.html"
+  status = 301
+
+[[redirects]]
+  from = "/resources/faqs/"
+  to = "/pages/faqs.html"
+  status = 301
+
+[[redirects]]
+  from = "/resources/payment-options"
+  to = "/pages/payment-options.html"
+  status = 301
+
+[[redirects]]
+  from = "/resources/payment-options/"
+  to = "/pages/payment-options.html"
+  status = 301
+
+[[redirects]]
+  from = "/resources/spine-education"
+  to = "/pages/spine-education.html"
+  status = 301
+
+[[redirects]]
+  from = "/resources/spine-education/"
+  to = "/pages/spine-education.html"
+  status = 301
+
+[[redirects]]
+  from = "/resources/get-directions"
+  to = "/?section=locations"
+  status = 301
+
+[[redirects]]
+  from = "/resources/get-directions/"
+  to = "/?section=locations"
+  status = 301
+
+[[redirects]]
+  from = "/resources/blog"
+  to = "/?section=blog"
+  status = 301
+
+[[redirects]]
+  from = "/resources/blog/"
+  to = "/?section=blog"
+  status = 301
+
+[[redirects]]
+  from = "/resources"
+  to = "/pages/resources.html"
+  status = 301
+
+[[redirects]]
+  from = "/resources/"
+  to = "/pages/resources.html"
+  status = 301
+
+[[redirects]]
+  from = "/resources/*"
+  to = "/pages/resources.html"
+  status = 301
+
+[[redirects]]
+  from = "/new-patients/intake-form"
+  to = "/pages/new-patients.html"
+  status = 301
+
+[[redirects]]
+  from = "/new-patients/intake-form/"
+  to = "/pages/new-patients.html"
+  status = 301
+
+[[redirects]]
+  from = "/new-patients"
+  to = "/pages/new-patients.html"
+  status = 301
+
+[[redirects]]
+  from = "/new-patients/"
+  to = "/pages/new-patients.html"
+  status = 301
+
+[[redirects]]
+  from = "/privacy-policy"
+  to = "/pages/privacy-policy.html"
+  status = 301
+
+[[redirects]]
+  from = "/privacy-policy/"
+  to = "/pages/privacy-policy.html"
+  status = 301
+
+[[redirects]]
+  from = "/privacy"
+  to = "/pages/privacy-policy.html"
+  status = 301
+
+[[redirects]]
+  from = "/privacy/"
+  to = "/pages/privacy-policy.html"
+  status = 301
+
+[[redirects]]
+  from = "/testimonials-and-videos"
+  to = "/pages/testimonials-page.html"
+  status = 301
+
+[[redirects]]
+  from = "/testimonials-and-videos/"
+  to = "/pages/testimonials-page.html"
+  status = 301
+
+[[redirects]]
+  from = "/book-appointment"
+  to = "/?section=contact"
+  status = 301
+
+[[redirects]]
+  from = "/book-appointment/"
+  to = "/?section=contact"
+  status = 301
+
+[[redirects]]
+  from = "/appointment"
+  to = "/?section=contact"
+  status = 301
+
+[[redirects]]
+  from = "/book"
+  to = "/?section=contact"
+  status = 301
+
+[[redirects]]
+  from = "/directions"
+  to = "/?section=locations"
+  status = 301
+
+[[redirects]]
+  from = "/directions/"
+  to = "/?section=locations"
+  status = 301
+
+[[redirects]]
+  from = "/get-directions"
+  to = "/?section=locations"
+  status = 301
+
+[[redirects]]
+  from = "/get-directions/"
+  to = "/?section=locations"
+  status = 301
+
+[[redirects]]
+  from = "/locations"
+  to = "/?section=locations"
+  status = 301
+
+[[redirects]]
+  from = "/goodbye-back-pain"
+  to = "/?section=treatment"
+  status = 301
+
+[[redirects]]
+  from = "/testimonials"
+  to = "/?section=testimonials"
+  status = 301
+
+[[redirects]]
+  from = "/blog"
+  to = "/?section=blog"
+  status = 301
+
+# Do not add a /* → index.html SPA fallback.
+# This is a multi-page static site; a catch-all can break CSS/JS on some hosts.

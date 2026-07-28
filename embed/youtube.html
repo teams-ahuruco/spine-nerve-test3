@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <title>Patient testimonial</title>
+  <style>
+    html, body { height: 100%; margin: 0; background: #000; overflow: hidden; }
+    iframe { width: 100%; height: 100%; border: 0; display: block; }
+  </style>
+</head>
+<body>
+  <iframe
+    id="player"
+    title="YouTube video"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen"
+    allowfullscreen
+    referrerpolicy="strict-origin-when-cross-origin"
+  ></iframe>
+  <script>
+    (function () {
+      var params = new URLSearchParams(location.search);
+      var id = (params.get('v') || '').trim();
+      if (!/^[A-Za-z0-9_-]{6,20}$/.test(id)) {
+        document.body.textContent = 'Missing video.';
+        return;
+      }
+      // Always identify as the live site. Localhost origins + enablejsapi can trigger Error 153.
+      var site = 'https://www.spineandnerveghana.com';
+      var q = new URLSearchParams({
+        autoplay: params.get('autoplay') || '1',
+        rel: '0',
+        modestbranding: '1',
+        playsinline: '1',
+        widget_referrer: site
+      });
+      document.getElementById('player').src =
+        'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(id) + '?' + q.toString();
+    })();
+  </script>
+</body>
+</html>

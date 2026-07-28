@@ -1,0 +1,414 @@
+{
+  "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "/resources/get-directions",
+      "destination": "/?section=locations",
+      "permanent": true
+    },
+    {
+      "source": "/resources/get-directions/",
+      "destination": "/?section=locations",
+      "permanent": true
+    },
+    {
+      "source": "/get-directions",
+      "destination": "/?section=locations",
+      "permanent": true
+    },
+    {
+      "source": "/get-directions/",
+      "destination": "/?section=locations",
+      "permanent": true
+    },
+    {
+      "source": "/contact",
+      "destination": "/?section=contact",
+      "permanent": true
+    },
+    {
+      "source": "/contact/",
+      "destination": "/?section=contact",
+      "permanent": true
+    },
+    {
+      "source": "/back-neck-pain-treatment",
+      "destination": "/pages/back-neck-treatment.html",
+      "permanent": true
+    },
+    {
+      "source": "/back-neck-pain-treatment/",
+      "destination": "/pages/back-neck-treatment.html",
+      "permanent": true
+    },
+    {
+      "source": "/knee-decompression",
+      "destination": "/pages/knee-decompression.html",
+      "permanent": true
+    },
+    {
+      "source": "/knee-decompression/",
+      "destination": "/pages/knee-decompression.html",
+      "permanent": true
+    },
+    {
+      "source": "/neuropathy-treatment",
+      "destination": "/pages/neuropathy-treatment.html",
+      "permanent": true
+    },
+    {
+      "source": "/neuropathy-treatment/",
+      "destination": "/pages/neuropathy-treatment.html",
+      "permanent": true
+    },
+    {
+      "source": "/about/dr-craig-slapinski",
+      "destination": "/pages/dr-craig-slapinski.html",
+      "permanent": true
+    },
+    {
+      "source": "/about/dr-craig-slapinski/",
+      "destination": "/pages/dr-craig-slapinski.html",
+      "permanent": true
+    },
+    {
+      "source": "/about",
+      "destination": "/pages/about-team.html",
+      "permanent": true
+    },
+    {
+      "source": "/about/",
+      "destination": "/pages/about-team.html",
+      "permanent": true
+    },
+    {
+      "source": "/about/:path*",
+      "destination": "/pages/about-team.html",
+      "permanent": true
+    },
+    {
+      "source": "/symptoms/back-and-neck-pain",
+      "destination": "/pages/back-neck-pain.html",
+      "permanent": true
+    },
+    {
+      "source": "/symptoms/back-and-neck-pain/",
+      "destination": "/pages/back-neck-pain.html",
+      "permanent": true
+    },
+    {
+      "source": "/symptoms/knee-and-hip-pain",
+      "destination": "/pages/knee-hip-pain.html",
+      "permanent": true
+    },
+    {
+      "source": "/symptoms/knee-and-hip-pain/",
+      "destination": "/pages/knee-hip-pain.html",
+      "permanent": true
+    },
+    {
+      "source": "/symptoms/neuropathy",
+      "destination": "/pages/neuropathy.html",
+      "permanent": true
+    },
+    {
+      "source": "/symptoms/neuropathy/",
+      "destination": "/pages/neuropathy.html",
+      "permanent": true
+    },
+    {
+      "source": "/symptoms/:path*",
+      "destination": "/pages/back-neck-pain.html",
+      "permanent": true
+    },
+    {
+      "source": "/resources/faqs",
+      "destination": "/pages/faqs.html",
+      "permanent": true
+    },
+    {
+      "source": "/resources/faqs/",
+      "destination": "/pages/faqs.html",
+      "permanent": true
+    },
+    {
+      "source": "/resources/payment-options",
+      "destination": "/pages/payment-options.html",
+      "permanent": true
+    },
+    {
+      "source": "/resources/payment-options/",
+      "destination": "/pages/payment-options.html",
+      "permanent": true
+    },
+    {
+      "source": "/resources/spine-education",
+      "destination": "/pages/spine-education.html",
+      "permanent": true
+    },
+    {
+      "source": "/resources/spine-education/",
+      "destination": "/pages/spine-education.html",
+      "permanent": true
+    },
+    {
+      "source": "/resources/blog",
+      "destination": "/?section=blog",
+      "permanent": true
+    },
+    {
+      "source": "/resources/blog/",
+      "destination": "/?section=blog",
+      "permanent": true
+    },
+    {
+      "source": "/resources",
+      "destination": "/pages/resources.html",
+      "permanent": true
+    },
+    {
+      "source": "/resources/",
+      "destination": "/pages/resources.html",
+      "permanent": true
+    },
+    {
+      "source": "/resources/:path*",
+      "destination": "/pages/resources.html",
+      "permanent": true
+    },
+    {
+      "source": "/new-patients/intake-form",
+      "destination": "/pages/new-patients.html",
+      "permanent": true
+    },
+    {
+      "source": "/new-patients/intake-form/",
+      "destination": "/pages/new-patients.html",
+      "permanent": true
+    },
+    {
+      "source": "/new-patients",
+      "destination": "/pages/new-patients.html",
+      "permanent": true
+    },
+    {
+      "source": "/new-patients/",
+      "destination": "/pages/new-patients.html",
+      "permanent": true
+    },
+    {
+      "source": "/privacy-policy",
+      "destination": "/pages/privacy-policy.html",
+      "permanent": true
+    },
+    {
+      "source": "/privacy-policy/",
+      "destination": "/pages/privacy-policy.html",
+      "permanent": true
+    },
+    {
+      "source": "/privacy",
+      "destination": "/pages/privacy-policy.html",
+      "permanent": true
+    },
+    {
+      "source": "/privacy/",
+      "destination": "/pages/privacy-policy.html",
+      "permanent": true
+    },
+    {
+      "source": "/testimonials-and-videos",
+      "destination": "/pages/testimonials-page.html",
+      "permanent": true
+    },
+    {
+      "source": "/testimonials-and-videos/",
+      "destination": "/pages/testimonials-page.html",
+      "permanent": true
+    },
+    {
+      "source": "/book-appointment",
+      "destination": "/?section=contact",
+      "permanent": true
+    },
+    {
+      "source": "/book-appointment/",
+      "destination": "/?section=contact",
+      "permanent": true
+    },
+    {
+      "source": "/appointment",
+      "destination": "/?section=contact",
+      "permanent": true
+    },
+    {
+      "source": "/appointment/",
+      "destination": "/?section=contact",
+      "permanent": true
+    },
+    {
+      "source": "/book",
+      "destination": "/?section=contact",
+      "permanent": true
+    },
+    {
+      "source": "/book/",
+      "destination": "/?section=contact",
+      "permanent": true
+    },
+    {
+      "source": "/directions",
+      "destination": "/?section=locations",
+      "permanent": true
+    },
+    {
+      "source": "/directions/",
+      "destination": "/?section=locations",
+      "permanent": true
+    },
+    {
+      "source": "/location",
+      "destination": "/?section=locations",
+      "permanent": true
+    },
+    {
+      "source": "/location/",
+      "destination": "/?section=locations",
+      "permanent": true
+    },
+    {
+      "source": "/locations",
+      "destination": "/?section=locations",
+      "permanent": true
+    },
+    {
+      "source": "/locations/",
+      "destination": "/?section=locations",
+      "permanent": true
+    },
+    {
+      "source": "/goodbye-back-pain",
+      "destination": "/?section=treatment",
+      "permanent": true
+    },
+    {
+      "source": "/goodbye-back-pain/",
+      "destination": "/?section=treatment",
+      "permanent": true
+    },
+    {
+      "source": "/testimonials",
+      "destination": "/?section=testimonials",
+      "permanent": true
+    },
+    {
+      "source": "/testimonials/",
+      "destination": "/?section=testimonials",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "destination": "/?section=blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/",
+      "destination": "/?section=blog",
+      "permanent": true
+    },
+    {
+      "source": "/back-pain-and-remote-work-setting-up-a-spine-friendly-home-office",
+      "destination": "/?post=back-pain-remote-work",
+      "permanent": true
+    },
+    {
+      "source": "/back-pain-and-remote-work-setting-up-a-spine-friendly-home-office/",
+      "destination": "/?post=back-pain-remote-work",
+      "permanent": true
+    },
+    {
+      "source": "/understanding-knee-osteoarthritis-2",
+      "destination": "/?post=understanding-knee-osteoarthritis",
+      "permanent": true
+    },
+    {
+      "source": "/understanding-knee-osteoarthritis-2/",
+      "destination": "/?post=understanding-knee-osteoarthritis",
+      "permanent": true
+    },
+    {
+      "source": "/understanding-peripheral-neuropathy-causessymptoms-and-treatment-options",
+      "destination": "/?post=understanding-peripheral-neuropathy",
+      "permanent": true
+    },
+    {
+      "source": "/understanding-peripheral-neuropathy-causessymptoms-and-treatment-options/",
+      "destination": "/?post=understanding-peripheral-neuropathy",
+      "permanent": true
+    },
+    {
+      "source": "/discover-lasting-relief-at-spine-nerve-center-ghanayour-non-invasive-drug-free-solution-to-chronic-pain",
+      "destination": "/?post=discover-lasting-relief",
+      "permanent": true
+    },
+    {
+      "source": "/discover-lasting-relief-at-spine-nerve-center-ghanayour-non-invasive-drug-free-solution-to-chronic-pain/",
+      "destination": "/?post=discover-lasting-relief",
+      "permanent": true
+    },
+    {
+      "source": "/home-remedies-for-back-pain-effective-strategies-to-relieve-discomfort",
+      "destination": "/?post=home-remedies-back-pain",
+      "permanent": true
+    },
+    {
+      "source": "/home-remedies-for-back-pain-effective-strategies-to-relieve-discomfort/",
+      "destination": "/?post=home-remedies-back-pain",
+      "permanent": true
+    },
+    {
+      "source": "/beyond-the-crash-how-whiplash-can-haunt-you-for-years",
+      "destination": "/?post=beyond-the-crash-whiplash",
+      "permanent": true
+    },
+    {
+      "source": "/beyond-the-crash-how-whiplash-can-haunt-you-for-years/",
+      "destination": "/?post=beyond-the-crash-whiplash",
+      "permanent": true
+    },
+    {
+      "source": "/the-impact-of-posture-on-aging-back-pain-and-neck-pain-aguide-to-proper-sitting-and-sleeping-posture",
+      "destination": "/?post=posture-aging-back-neck-pain",
+      "permanent": true
+    },
+    {
+      "source": "/the-impact-of-posture-on-aging-back-pain-and-neck-pain-aguide-to-proper-sitting-and-sleeping-posture/",
+      "destination": "/?post=posture-aging-back-neck-pain",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        }
+      ]
+    },
+    {
+      "source": "/embed/(.*)",
+      "headers": [
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        }
+      ]
+    }
+  ]
+}
